@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tsbuildinfo
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local database
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+database/*.sqlite3
+
+# Logs
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
